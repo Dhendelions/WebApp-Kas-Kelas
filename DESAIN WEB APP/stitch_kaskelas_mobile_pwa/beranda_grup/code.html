@@ -1,0 +1,587 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Grup — KasKelas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'on-success': '#042F22',
+        'warning': '#FBBF24',
+        'on-warning': '#422006',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00855D',
+        'light-on-primary-container': '#F5FFF7',
+        'light-secondary': '#3E6753',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C0EDD3',
+        'light-on-secondary-container': '#446D58',
+        'light-tertiary': '#9B3E3B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA5551',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#D8E6DC',
+        'light-on-surface-variant': '#3D4A42',
+        'light-outline': '#6D7A72',
+        'light-outline-variant': '#BCCAC0',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#68DBA9',
+        'dark-primary': '#10B981',
+        'dark-on-primary': '#042F22',
+        'dark-primary-container': '#059669',
+        'dark-on-primary-container': '#1B1C1C',
+        'dark-secondary': '#34D399',
+        'dark-on-secondary': '#042F22',
+        'dark-secondary-container': '#064E3B',
+        'dark-on-secondary-container': '#6EE7B7',
+        'dark-tertiary': '#60A5FA',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E3A5F',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#3B181E',
+        'dark-on-error-container': '#FCA5A5',
+        'dark-background': '#111827',
+        'dark-on-background': '#F3F4F6',
+        'dark-surface': '#111827',
+        'dark-surface-dim': '#151F2E',
+        'dark-surface-bright': '#273449',
+        'dark-surface-container-lowest': '#1F2937',
+        'dark-surface-container-low': '#182334',
+        'dark-surface-container': '#273449',
+        'dark-surface-container-high': '#273449',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-variant': '#151F2E',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F3F4F6',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#059669',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-[884px] max-w-md lg:max-w-5xl mx-auto flex flex-col lg:flex-row bg-dark-surface pb-20 lg:pb-0 transition-colors duration-state-change" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Desktop Sidebar (Global Nav) -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 lg:flex-col lg:border-r lg:border-dark-outline-variant/60 lg:bg-dark-surface-container-lowest lg:p-gutter-lg lg:gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded-md bg-dark-primary flex items-center justify-center" aria-hidden="true">
+          <svg class="w-4 h-4 text-dark-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <span class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">KasKelas</span>
+      </div>
+
+      <nav aria-label="Navigasi desktop" class="flex flex-col gap-gutter-xs">
+        <a href="BerandaGrup.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-dark-secondary-container/40 text-dark-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat_bubble</span>
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../notifications/Notifikasi.html" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container-low font-label text-label-lg">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span data-design-text-token="label-lg">Notifikasi</span>
+          </span>
+          <span class="px-1.5 py-0.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="../accessibility-settings/PreferensiAksesibilitas.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container-low font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg">Pengaturan</span>
+        </a>
+      </nav>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-dark-surface-container-lowest border-b border-dark-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded-md bg-dark-primary flex items-center justify-center lg:hidden" aria-hidden="true">
+          <svg class="w-4 h-4 text-dark-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <h1 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">KasKelas</h1>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs relative">
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Cari grup" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-dark-on-surface-variant hover:bg-dark-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+        </button>
+
+        <!-- Night Mode Toggle (between Cari and Pengaturan) -->
+        
+
+        <button id="btn-pengaturan" type="button" onclick="toggleSettingsMenu()" aria-label="Menu profil" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-low text-dark-on-surface hover:bg-dark-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_circle</span>
+        </button>
+
+        <!-- Menu Pengaturan Popover -->
+        <div id="menu-pengaturan" hidden role="menu" aria-label="Menu pengaturan" class="absolute right-0 top-12 w-60 rounded-lg bg-dark-surface-container-lowest border border-dark-outline-variant shadow-lg py-gutter-xs z-40">
+          <div class="px-gutter-md py-gutter-sm border-b border-dark-outline-variant/50">
+            <p class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">Pengaturan</p>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Kelola preferensi aplikasi</p>
+          </div>
+          <button type="button" onclick="window.location.href=&#39;../accessibility-settings/PreferensiAksesibilitas.html&#39;" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm text-left text-dark-on-surface hover:bg-dark-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">tune</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Tampilan &amp; Aksesibilitas</span>
+          </button>
+          <button type="button" onclick="window.location.href=&#39;../notifications/Notifikasi.html&#39;" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm text-left text-dark-on-surface hover:bg-dark-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">notifications_active</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Pusat Notifikasi</span>
+          </button>
+          <button type="button" onclick="window.location.href=&#39;../accessibility-settings/PreferensiAksesibilitas.html&#39;" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm text-left text-dark-on-surface hover:bg-dark-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[18px] text-dark-on-surface-variant" aria-hidden="true">shield</span>
+            <span class="font-body text-body-md" data-design-text-token="body-md">Privasi &amp; Keamanan</span>
+          </button>
+          <div class="my-gutter-xs border-t border-dark-outline-variant/50"></div>
+          <button type="button" onclick="window.location.href=&#39;../auth-phone/MasukNomorHP.html&#39;" role="menuitem" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm text-left text-dark-error hover:bg-dark-error-container/40 transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Keluar</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 flex flex-col">
+      <!-- Quick Group Actions -->
+      <section aria-label="Aksi grup" class="px-page-margin py-gutter-md grid grid-cols-2 gap-gutter-md">
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openModal(&#39;modal-buat-grup&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Buat Grup</span>
+        </button>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="openModal(&#39;modal-gabung-grup&#39;)" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant text-dark-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-low">
+          <span class="material-symbols-outlined text-[18px] text-dark-primary" aria-hidden="true">group_add</span>
+          <span data-design-text-token="label-lg">Gabung Grup</span>
+        </button>
+      </section>
+
+      <!-- Section Heading -->
+      <div class="px-page-margin pb-gutter-sm flex items-center justify-between">
+        <h2 class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Daftar Grup Anda (4)</h2>
+        
+      </div>
+
+      <!-- Group List -->
+      <section aria-label="Daftar grup" class="bg-dark-surface-container-lowest border-y border-dark-outline-variant/60 divide-y divide-dark-outline-variant/40 transition-colors duration-state-change">
+        <!-- Group Item 1 -->
+        <a href="../group-chat/ObrolanGrup.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="flex items-center gap-gutter-md px-page-margin py-gutter-md hover:bg-dark-surface-container-low/60 transition-colors duration-state-change ease-state-change">
+          <div class="w-12 h-12 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0 font-headline text-title-md">
+            <span data-design-text-token="title-md">XI</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-dark-on-surface truncate" data-design-text-token="title-sm">XI IPA 2 — Kas Utama</h3>
+              <span class="font-body text-body-sm text-dark-primary tabular-nums shrink-0" data-design-text-token="body-sm">14.20</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p class="font-body text-body-sm text-dark-on-surface-variant truncate" data-design-text-token="body-sm">
+                Nadya: Sudah upload struk fotokopi LKS ya
+              </p>
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm tabular-nums shrink-0">
+                <span data-design-text-token="label-sm">4</span>
+              </span>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-0.5">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[13px]" aria-hidden="true">account_balance_wallet</span>
+                Saldo Rp 1.450.000
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Group Item 2 -->
+        <a href="../group-chat/ObrolanGrup.html" class="flex items-center gap-gutter-md px-page-margin py-gutter-md hover:bg-dark-surface-container-low/60 transition-colors duration-state-change ease-state-change">
+          <div class="w-12 h-12 rounded-full bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center shrink-0 font-headline text-title-md">
+            <span data-design-text-token="title-md">OS</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-dark-on-surface truncate" data-design-text-token="title-sm">OSIS Sekbid Keuangan</h3>
+              <span class="font-body text-body-sm text-dark-primary tabular-nums shrink-0" data-design-text-token="body-sm">11.05</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p class="font-body text-body-sm text-dark-on-surface-variant truncate" data-design-text-token="body-sm">
+                Raka: Proposal dana pentas seni disetujui
+              </p>
+              <span role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm tabular-nums shrink-0">
+                <span data-design-text-token="label-sm">2</span>
+              </span>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-0.5">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[13px]" aria-hidden="true">account_balance_wallet</span>
+                Saldo Rp 3.200.000
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Group Item 3 -->
+        <a href="../group-chat/ObrolanGrup.html" class="flex items-center gap-gutter-md px-page-margin py-gutter-md hover:bg-dark-surface-container-low/60 transition-colors duration-state-change ease-state-change">
+          <div class="w-12 h-12 rounded-full bg-dark-surface-container text-dark-on-surface flex items-center justify-center shrink-0 font-headline text-title-md">
+            <span data-design-text-token="title-md">EF</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-dark-on-surface truncate" data-design-text-token="title-sm">Ekskul Futsal SMA 4</h3>
+              <span class="font-body text-body-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="body-sm">Kemarin</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p class="font-body text-body-sm text-dark-on-surface-variant truncate" data-design-text-token="body-sm">
+                Dimas: Patungan sewa lapangan Jumat sore
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-0.5">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[13px]" aria-hidden="true">lock</span>
+                Saldo Hanya Admin
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Group Item 4 -->
+        <a href="../group-chat/ObrolanGrup.html" class="flex items-center gap-gutter-md px-page-margin py-gutter-md hover:bg-dark-surface-container-low/60 transition-colors duration-state-change ease-state-change">
+          <div class="w-12 h-12 rounded-full bg-dark-surface-variant text-dark-on-surface-variant flex items-center justify-center shrink-0 font-headline text-title-md">
+            <span data-design-text-token="title-md">PS</span>
+          </div>
+          <div class="flex-1 min-w-0 flex flex-col gap-0.5">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-sm text-dark-on-surface truncate" data-design-text-token="title-sm">Panitia Pentas Seni</h3>
+              <span class="font-body text-body-sm text-dark-on-surface-variant tabular-nums shrink-0" data-design-text-token="body-sm">14 Des</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <p class="font-body text-body-sm text-dark-on-surface-variant truncate" data-design-text-token="body-sm">
+                Sinta: Laporan dana sponsor bulan ini beres
+              </p>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-0.5">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[13px]" aria-hidden="true">account_balance_wallet</span>
+                Saldo Rp 5.650.000
+              </span>
+            </div>
+          </div>
+        </a>
+      </section>
+    </main>
+    </div>
+
+    <!-- Bottom Navigation (3 items) -->
+    <nav aria-label="Navigasi utama" class="lg:hidden fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-dark-surface-container-lowest border-t border-dark-outline-variant/60 px-gutter-lg py-gutter-sm transition-colors duration-state-change">
+      <div class="grid grid-cols-3 items-center">
+        <a href="BerandaGrup.html" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-dark-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">chat_bubble</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span>
+        </a>
+        <a href="../notifications/Notifikasi.html" class="flex flex-col items-center gap-0.5 py-1 text-dark-on-surface-variant hover:text-dark-on-surface relative">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Notifikasi</span>
+        </a>
+        <a href="../accessibility-settings/PreferensiAksesibilitas.html" class="flex flex-col items-center gap-0.5 py-1 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Pengaturan</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Pop-up Buat Grup -->
+  <div id="modal-buat-grup" hidden role="dialog" aria-modal="true" aria-labelledby="title-buat-grup" class="fixed inset-0 z-50 bg-black/60 flex items-end sm:items-center justify-center p-0 sm:p-gutter-lg">
+    <div class="w-full max-w-md bg-dark-surface-container-lowest rounded-t-xl sm:rounded-xl border border-dark-outline-variant/60 p-page-margin pb-gutter-xl flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 id="title-buat-grup" class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Buat Grup Baru</h2>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Atur identitas grup dan visibilitas kas</p>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-buat-grup&#39;)" aria-label="Tutup pop-up buat grup" class="w-9 h-9 rounded-full inline-flex items-center justify-center text-dark-on-surface-variant hover:bg-dark-surface-container-low transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form onsubmit="handleBuatGrup(event)" class="flex flex-col gap-gutter-md">
+        <!-- Foto / Ikon Grup -->
+        <div class="flex items-center gap-gutter-md p-gutter-sm rounded-lg bg-dark-surface-container-low border border-dark-outline-variant/50">
+          <div class="w-12 h-12 rounded-full bg-dark-secondary-container text-dark-on-secondary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">groups</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <p class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Foto atau Ikon Grup</p>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Opsional, mudah dikenali anggota</p>
+          </div>
+          <button type="button" onclick="showToast(&#39;Pilih foto grup&#39;)" class="px-gutter-sm py-1.5 rounded-sm bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-primary hover:bg-dark-surface-container-high transition-colors">
+            Pilih
+          </button>
+        </div>
+
+        <!-- Nama Grup -->
+        <div class="flex flex-col gap-1.5">
+          <label for="input-nama-grup" class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Nama Grup</label>
+          <input id="input-nama-grup" type="text" required placeholder="Contoh: XII IPA 1 — Kas Kelas" class="w-full px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary outline-none">
+        </div>
+
+        <!-- Deskripsi -->
+        <div class="flex flex-col gap-1.5">
+          <label for="input-deskripsi-grup" class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Deskripsi Singkat</label>
+          <input id="input-deskripsi-grup" type="text" placeholder="Contoh: Kas rutin mingguan dan kegiatan kelas" class="w-full px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary outline-none">
+        </div>
+
+        <!-- Pengaturan Privasi Saldo -->
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Visibilitas Saldo Kas</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex items-start gap-gutter-xs p-gutter-sm rounded-md border border-dark-primary bg-dark-secondary-container/30 cursor-pointer">
+              <input type="radio" name="privasi-grup" value="publik" checked class="mt-0.5 text-dark-primary focus:ring-dark-primary">
+              <span class="flex flex-col">
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Publik Grup</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Semua anggota lihat</span>
+              </span>
+            </label>
+            <label class="flex items-start gap-gutter-xs p-gutter-sm rounded-md border border-dark-outline-variant bg-dark-surface-container-low cursor-pointer">
+              <input type="radio" name="privasi-grup" value="admin" class="mt-0.5 text-dark-primary focus:ring-dark-primary">
+              <span class="flex flex-col">
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Hanya Admin</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Bendahara saja</span>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="closeModal(&#39;modal-buat-grup&#39;)" class="px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container transition-colors">
+            Batal
+          </button>
+          <button type="submit" class="px-gutter-md py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors">
+            Buat Grup
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Pop-up Gabung Grup -->
+  <div id="modal-gabung-grup" hidden role="dialog" aria-modal="true" aria-labelledby="title-gabung-grup" class="fixed inset-0 z-50 bg-black/60 flex items-end sm:items-center justify-center p-0 sm:p-gutter-lg">
+    <div class="w-full max-w-md bg-dark-surface-container-lowest rounded-t-xl sm:rounded-xl border border-dark-outline-variant/60 p-page-margin pb-gutter-xl flex flex-col gap-gutter-md shadow-xl">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div>
+          <h2 id="title-gabung-grup" class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Gabung ke Grup</h2>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Masukkan kode undangan dari bendahara</p>
+        </div>
+        <button type="button" onclick="closeModal(&#39;modal-gabung-grup&#39;)" aria-label="Tutup pop-up gabung grup" class="w-9 h-9 rounded-full inline-flex items-center justify-center text-dark-on-surface-variant hover:bg-dark-surface-container-low transition-colors">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form onsubmit="handleGabungGrup(event)" class="flex flex-col gap-gutter-md">
+        <!-- Kode Undangan -->
+        <div class="flex flex-col gap-1.5">
+          <label for="input-kode-undangan" class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Kode Undangan atau Tautan</label>
+          <input id="input-kode-undangan" type="text" required value="KAS-XI-IPS1" placeholder="Contoh: KAS-XI-IPS1" class="w-full px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant font-mono text-mono-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary outline-none">
+        </div>
+
+        <!-- Pratinjau Grup -->
+        <div class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant/60 p-gutter-md flex items-center gap-gutter-md">
+          <div class="w-11 h-11 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0 font-headline text-title-md">
+            <span>IS</span>
+          </div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <p class="font-title text-title-sm text-dark-on-surface truncate" data-design-text-token="title-sm">XI IPS 1 — Kas Semester</p>
+              <span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm">Aktif</span>
+            </div>
+            <p class="font-body text-body-sm text-dark-on-surface-variant truncate" data-design-text-token="body-sm">34 anggota · Bendahara: Rina S.</p>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="closeModal(&#39;modal-gabung-grup&#39;)" class="px-gutter-md py-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-container transition-colors">
+            Batal
+          </button>
+          <button type="submit" class="px-gutter-md py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:bg-dark-primary-container transition-colors">
+            Gabung Sekarang
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast-beranda" hidden role="status" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-gutter-md py-gutter-sm rounded-full bg-dark-inverse-surface text-dark-inverse-on-surface font-label text-label-md shadow-lg whitespace-nowrap">
+  </div>
+
+  <script>
+    function openModal(id) {
+      closeSettingsMenu();
+      var el = document.getElementById(id);
+      if (el) el.hidden = false;
+    }
+
+    function closeModal(id) {
+      var el = document.getElementById(id);
+      if (el) el.hidden = true;
+    }
+
+    function toggleSettingsMenu() {
+      var menu = document.getElementById('menu-pengaturan');
+      var btn = document.getElementById('btn-pengaturan');
+      if (!menu || !btn) return;
+      var willShow = menu.hidden;
+      menu.hidden = !willShow;
+      btn.setAttribute('aria-expanded', willShow ? 'true' : 'false');
+    }
+
+    function closeSettingsMenu() {
+      var menu = document.getElementById('menu-pengaturan');
+      var btn = document.getElementById('btn-pengaturan');
+      if (menu) menu.hidden = true;
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    var toastTimer = null;
+    function showToast(msg) {
+      closeSettingsMenu();
+      var toast = document.getElementById('toast-beranda');
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () {
+        toast.hidden = true;
+      }, 2400);
+    }
+
+    function handleBuatGrup(e) {
+      e.preventDefault();
+      var nama = document.getElementById('input-nama-grup').value.trim() || 'Grup Baru';
+      closeModal('modal-buat-grup');
+      showToast('Grup "' + nama + '" berhasil dibuat');
+    }
+
+    function handleGabungGrup(e) {
+      e.preventDefault();
+      closeModal('modal-gabung-grup');
+      showToast('Berhasil bergabung ke XI IPS 1 — Kas Semester');
+    }
+
+    function toggleDarkMode() {
+      var isDark = document.documentElement.classList.toggle('dark');
+      var btn = document.getElementById('btn-nightmode');
+      var icon = document.getElementById('icon-nightmode');
+      if (btn) {
+        btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        btn.setAttribute('aria-label', isDark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap');
+      }
+      if (icon) {
+        icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      }
+      showToast(isDark ? 'Mode gelap aktif' : 'Mode terang aktif');
+    }
+
+    document.addEventListener('click', function (e) {
+      var menu = document.getElementById('menu-pengaturan');
+      var btn = document.getElementById('btn-pengaturan');
+      if (menu && !menu.hidden && !menu.contains(e.target) && btn && !btn.contains(e.target)) {
+        closeSettingsMenu();
+      }
+    });
+  </script>
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

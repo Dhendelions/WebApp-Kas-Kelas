@@ -1,0 +1,284 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+/* ==========================================================================
+   KasKelas Semantic Design Tokens (Light & Dark Mode)
+   ========================================================================== */
+:root {
+    color-scheme: light;
+
+    --kk-bg-main: #ECF6F0;
+    --kk-bg-secondary: #E2EFE8;
+    --kk-bg-card: #FFFFFF;
+    --kk-bg-elevated: #F4FAF6;
+    --kk-bg-input: #EBF4EE;
+    --kk-border: #CFE2D7;
+
+    --kk-text-primary: #17332D;
+    --kk-text-secondary: #536B63;
+    --kk-text-muted: #768A83;
+
+    --kk-accent: #087F5B;
+    --kk-accent-hover: #066B4D;
+    --kk-accent-contrast: #FFFFFF;
+    --kk-accent-soft: rgba(8, 127, 91, 0.11);
+
+    --kk-income: #087F5B;
+    --kk-income-soft: rgba(8, 127, 91, 0.12);
+
+    --kk-expense: #DC5555;
+    --kk-expense-soft: rgba(220, 85, 85, 0.12);
+
+    --kk-warning: #B7791F;
+    --kk-warning-soft: rgba(183, 121, 31, 0.13);
+
+    --kk-info: #2563EB;
+    --kk-info-soft: rgba(37, 99, 235, 0.11);
+
+    --kk-bubble-out: #087F5B;
+    --kk-bubble-out-text: #FFFFFF;
+    --kk-bubble-out-muted: rgba(255, 255, 255, 0.78);
+    --kk-bubble-in: #FFFFFF;
+    --kk-bubble-in-text: #17332D;
+
+    --kk-backdrop: rgba(23, 51, 45, 0.45);
+    --kk-shadow-card: 0 1px 2px rgba(23, 51, 45, 0.05), 0 4px 12px rgba(23, 51, 45, 0.04);
+    --kk-shadow-elevated: 0 10px 28px rgba(23, 51, 45, 0.12);
+}
+
+.dark {
+    color-scheme: dark;
+
+    --kk-bg-main: #111827;
+    --kk-bg-secondary: #151F2E;
+    --kk-bg-card: #1F2937;
+    --kk-bg-elevated: #273449;
+    --kk-bg-input: #182334;
+    --kk-border: #374151;
+
+    --kk-text-primary: #F3F4F6;
+    --kk-text-secondary: #9CA3AF;
+    --kk-text-muted: #6B7280;
+
+    --kk-accent: #10B981;
+    --kk-accent-hover: #059669;
+    --kk-accent-contrast: #042F24;
+    --kk-accent-soft: rgba(16, 185, 129, 0.15);
+
+    --kk-income: #34D399;
+    --kk-income-soft: rgba(52, 211, 153, 0.14);
+
+    --kk-expense: #F87171;
+    --kk-expense-soft: rgba(248, 113, 113, 0.14);
+
+    --kk-warning: #FBBF24;
+    --kk-warning-soft: rgba(251, 191, 36, 0.15);
+
+    --kk-info: #60A5FA;
+    --kk-info-soft: rgba(96, 165, 250, 0.15);
+
+    --kk-bubble-out: #065F46;
+    --kk-bubble-out-text: #ECFDF5;
+    --kk-bubble-out-muted: rgba(236, 253, 245, 0.72);
+    --kk-bubble-in: #1F2937;
+    --kk-bubble-in-text: #F3F4F6;
+
+    --kk-backdrop: rgba(8, 13, 23, 0.72);
+    --kk-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25), 0 4px 12px rgba(0, 0, 0, 0.18);
+    --kk-shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+@theme inline {
+    --font-sans: 'Radio Canada Big', 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-display: 'Red Hat Display', 'Radio Canada Big', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Spline Sans Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    --color-kk-bg: var(--kk-bg-main);
+    --color-kk-bg-secondary: var(--kk-bg-secondary);
+    --color-kk-card: var(--kk-bg-card);
+    --color-kk-elevated: var(--kk-bg-elevated);
+    --color-kk-input: var(--kk-bg-input);
+    --color-kk-border: var(--kk-border);
+
+    --color-kk-text: var(--kk-text-primary);
+    --color-kk-text-secondary: var(--kk-text-secondary);
+    --color-kk-text-muted: var(--kk-text-muted);
+
+    --color-kk-accent: var(--kk-accent);
+    --color-kk-accent-hover: var(--kk-accent-hover);
+    --color-kk-accent-contrast: var(--kk-accent-contrast);
+    --color-kk-accent-soft: var(--kk-accent-soft);
+
+    --color-kk-income: var(--kk-income);
+    --color-kk-income-soft: var(--kk-income-soft);
+
+    --color-kk-expense: var(--kk-expense);
+    --color-kk-expense-soft: var(--kk-expense-soft);
+
+    --color-kk-warning: var(--kk-warning);
+    --color-kk-warning-soft: var(--kk-warning-soft);
+
+    --color-kk-info: var(--kk-info);
+    --color-kk-info-soft: var(--kk-info-soft);
+
+    --color-kk-bubble-out: var(--kk-bubble-out);
+    --color-kk-bubble-out-text: var(--kk-bubble-out-text);
+    --color-kk-bubble-in: var(--kk-bubble-in);
+    --color-kk-bubble-in-text: var(--kk-bubble-in-text);
+}
+
+@layer base {
+    html {
+        background-color: var(--kk-bg-main);
+        color: var(--kk-text-primary);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: clip;
+    }
+
+    body {
+        background-color: var(--kk-bg-main);
+        color: var(--kk-text-primary);
+        min-height: 100dvh;
+        overflow-x: clip;
+        transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    *,
+    *::before,
+    *::after {
+        border-color: var(--kk-border);
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    html[data-text-scale='small'] {
+        font-size: 14.5px;
+    }
+
+    html[data-text-scale='large'] {
+        font-size: 17.5px;
+    }
+
+    html[data-high-contrast='true'] {
+        --kk-border: #6B7280;
+    }
+
+    html[data-high-contrast='true'].dark {
+        --kk-border: #9CA3AF;
+        --kk-text-secondary: #D1D5DB;
+    }
+
+    html[data-high-contrast='true']:not(.dark) {
+        --kk-border: #60736D;
+        --kk-text-secondary: #17332D;
+    }
+
+    html[data-reduce-motion='true'] *,
+    html[data-reduce-motion='true'] *::before,
+    html[data-reduce-motion='true'] *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@keyframes kkPageEnter {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes kkFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes kkModalEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.96) translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.kk-page-transition {
+    animation: kkPageEnter 180ms cubic-bezier(0.2, 0, 0, 1) backwards;
+}
+
+.kk-modal-backdrop {
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    animation: kkFadeIn 150ms ease-out backwards;
+}
+
+.kk-modal-panel {
+    animation: kkModalEnter 170ms cubic-bezier(0.2, 0, 0, 1) backwards;
+}
+
+.kk-interactive {
+    transition: transform 140ms ease, background-color 150ms ease, border-color 150ms ease, opacity 150ms ease;
+}
+
+.kk-interactive:active {
+    transform: scale(0.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kk-page-transition,
+    .kk-modal-backdrop,
+    .kk-modal-panel {
+        animation: none;
+    }
+    .kk-interactive:active {
+        transform: none;
+    }
+}
+
+.kk-card-shadow {
+    box-shadow: var(--kk-shadow-card);
+}
+
+.kk-elevated-shadow {
+    box-shadow: var(--kk-shadow-elevated);
+}
+
+.kk-tabular {
+    font-variant-numeric: tabular-nums;
+}
+
+.kk-scroll-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.kk-scroll-thin::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.kk-scroll-thin::-webkit-scrollbar-thumb {
+    background-color: var(--kk-border);
+    border-radius: 9999px;
+}

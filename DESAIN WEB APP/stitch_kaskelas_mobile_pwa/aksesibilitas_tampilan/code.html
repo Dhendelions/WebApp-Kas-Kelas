@@ -1,0 +1,386 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan &amp; Aksesibilitas — KasKelas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#10B981',
+        'on-success': '#042F22',
+        'warning': '#FBBF24',
+        'on-warning': '#422006',
+        'light-primary': '#006948',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#00855D',
+        'light-on-primary-container': '#F5FFF7',
+        'light-secondary': '#3E6753',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C0EDD3',
+        'light-on-secondary-container': '#446D58',
+        'light-tertiary': '#9B3E3B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA5551',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#D8E6DC',
+        'light-on-surface-variant': '#3D4A42',
+        'light-outline': '#6D7A72',
+        'light-outline-variant': '#BCCAC0',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#68DBA9',
+        'dark-primary': '#10B981',
+        'dark-on-primary': '#042F22',
+        'dark-primary-container': '#059669',
+        'dark-on-primary-container': '#1B1C1C',
+        'dark-secondary': '#34D399',
+        'dark-on-secondary': '#042F22',
+        'dark-secondary-container': '#064E3B',
+        'dark-on-secondary-container': '#6EE7B7',
+        'dark-tertiary': '#60A5FA',
+        'dark-on-tertiary': '#0F172A',
+        'dark-tertiary-container': '#1E3A5F',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#F87171',
+        'dark-on-error': '#450A0A',
+        'dark-error-container': '#3B181E',
+        'dark-on-error-container': '#FCA5A5',
+        'dark-background': '#111827',
+        'dark-on-background': '#F3F4F6',
+        'dark-surface': '#111827',
+        'dark-surface-dim': '#151F2E',
+        'dark-surface-bright': '#273449',
+        'dark-surface-container-lowest': '#1F2937',
+        'dark-surface-container-low': '#182334',
+        'dark-surface-container': '#273449',
+        'dark-surface-container-high': '#273449',
+        'dark-surface-container-highest': '#334155',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-variant': '#151F2E',
+        'dark-on-surface-variant': '#9CA3AF',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F3F4F6',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#059669',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased transition-colors duration-state-change">
+  <div class="min-h-[884px] max-w-md lg:max-w-5xl mx-auto flex flex-col lg:flex-row bg-dark-surface pb-20 lg:pb-0 transition-colors duration-state-change" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Desktop Sidebar (Global Nav) -->
+    <aside class="hidden lg:flex lg:w-64 lg:shrink-0 lg:flex-col lg:border-r lg:border-dark-outline-variant/60 lg:bg-dark-surface-container-lowest lg:p-gutter-lg lg:gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-8 h-8 rounded-md bg-dark-primary flex items-center justify-center" aria-hidden="true">
+          <svg class="w-4 h-4 text-dark-on-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <span class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">KasKelas</span>
+      </div>
+
+      <nav aria-label="Navigasi desktop" class="flex flex-col gap-gutter-xs">
+        <a href="../groups-home/BerandaGrup.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container-low font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chat_bubble</span>
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../notifications/Notifikasi.html" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-md text-dark-on-surface-variant hover:bg-dark-surface-container-low font-label text-label-lg">
+          <span class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+            <span data-design-text-token="label-lg">Notifikasi</span>
+          </span>
+          <span class="px-1.5 py-0.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm tabular-nums">3</span>
+        </a>
+        <a href="PreferensiAksesibilitas.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-dark-secondary-container/40 text-dark-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg">Pengaturan</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 bg-dark-surface-container-lowest border-b border-dark-outline-variant/60 px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <button type="button" onclick="window.location.href='../groups-home/BerandaGrup.html'" aria-label="Kembali ke Beranda" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full text-dark-on-surface-variant hover:bg-dark-surface-container-low shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+          </button>
+          <div class="min-w-0">
+            <h1 class="font-headline text-headline-md text-dark-on-surface truncate" data-design-text-token="headline-md">Pengaturan</h1>
+            <p class="font-body text-body-sm text-dark-on-surface-variant truncate" data-design-text-token="body-sm">Profil, keamanan, tampilan &amp; aksesibilitas</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="px-page-margin py-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Profile & Account Summary Card -->
+        <section aria-label="Profil akun" class="bg-dark-surface-container-lowest border border-dark-outline-variant/60 rounded-lg p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <div class="w-12 h-12 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center shrink-0 font-headline text-title-md">
+              <span data-design-text-token="title-md">NP</span>
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <h2 class="font-title text-title-md text-dark-on-surface truncate" data-design-text-token="title-md">Nadya Putri</h2>
+                <span class="px-2 py-0.5 rounded-full bg-dark-secondary-container text-dark-on-secondary-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Admin</span>
+              </div>
+              <p class="font-body text-body-sm text-dark-on-surface-variant truncate tabular-nums" data-design-text-token="body-sm">+62 81234567890 · nadya@sekolah.sch.id</p>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-md bg-dark-surface-container-low border border-dark-outline-variant font-label text-label-sm text-dark-on-surface shrink-0" data-design-text-token="label-sm">Terverifikasi</span>
+        </section>
+
+        <!-- Live Accessibility Preview -->
+        <section aria-label="Pratinjau tampilan" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-dark-on-surface-variant" data-design-text-token="label-md">Pratinjau Tampilan &amp; Keterbacaan</span>
+          
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-start">
+          <!-- Display & Accessibility -->
+          <section class="bg-dark-surface-container-lowest border border-dark-outline-variant/60 rounded-lg shadow-sm overflow-hidden flex flex-col">
+            <div class="px-gutter-lg py-gutter-md border-b border-dark-outline-variant/40">
+              <h2 class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">Tampilan &amp; Aksesibilitas</h2>
+            </div>
+
+            <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Tema Warna</span>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" id="theme-dark-btn" onclick="setPreviewTheme('dark')" class="flex items-center justify-center gap-1.5 py-gutter-sm px-gutter-md rounded-md border border-dark-primary bg-dark-secondary-container/30 text-dark-on-surface font-label text-label-md">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dark_mode</span>
+                    <span data-design-text-token="label-md">Mode Gelap</span>
+                  </button>
+                  <button type="button" id="theme-light-btn" onclick="setPreviewTheme('light')" class="flex items-center justify-center gap-1.5 py-gutter-sm px-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface-variant font-label text-label-md">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">light_mode</span>
+                    <span data-design-text-token="label-md">Mode Terang</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Ukuran Teks</span>
+                  <span id="text-size-label" class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">Normal</span>
+                </div>
+                <div class="grid grid-cols-3 gap-gutter-xs bg-dark-surface-container-low p-1 rounded-md">
+                  <button type="button" onclick="setTextScale('Kecil', 'text-body-sm', this)" class="size-btn py-1.5 rounded-sm font-label text-label-sm text-dark-on-surface-variant">Kecil</button>
+                  <button type="button" onclick="setTextScale('Normal', 'text-body-md', this)" class="size-btn py-1.5 rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-sm">Normal</button>
+                  <button type="button" onclick="setTextScale('Besar', 'text-body-lg', this)" class="size-btn py-1.5 rounded-sm font-label text-label-sm text-dark-on-surface-variant">Besar</button>
+                </div>
+              </div>
+
+              <label class="pt-gutter-sm border-t border-dark-outline-variant/40 flex items-center justify-between gap-gutter-md cursor-pointer">
+                <div>
+                  <p class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Mode Kontras Tinggi</p>
+                  <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Pertegas garis batas kartu dan teks</p>
+                </div>
+                <input id="toggle-contrast" type="checkbox" onchange="toggleHighContrast(this.checked)" class="w-5 h-5 rounded border-dark-outline-variant bg-dark-surface-container-low text-dark-primary focus:ring-dark-primary">
+              </label>
+            </div>
+          </section>
+
+          <!-- Notifications, Language, Privacy & Security -->
+          <section class="bg-dark-surface-container-lowest border border-dark-outline-variant/60 rounded-lg shadow-sm overflow-hidden flex flex-col">
+            <div class="px-gutter-lg py-gutter-md border-b border-dark-outline-variant/40">
+              <h2 class="font-title text-title-sm text-dark-on-surface" data-design-text-token="title-sm">Notifikasi, Bahasa &amp; Privasi</h2>
+            </div>
+
+            <div class="p-gutter-lg flex flex-col gap-gutter-md">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Bahasa Aplikasi</span>
+                <select aria-label="Bahasa aplikasi" class="w-full rounded-md border border-dark-outline-variant bg-dark-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface focus:border-dark-primary focus:ring-1 focus:ring-dark-primary">
+                  <option value="id" selected="">Bahasa Indonesia</option>
+                  <option value="en">English</option>
+                </select>
+              </label>
+
+              <div class="flex flex-col divide-y divide-dark-outline-variant/40 pt-gutter-xs">
+                <label class="py-gutter-sm flex items-center justify-between gap-gutter-md cursor-pointer">
+                  <div>
+                    <p class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Pengingat Iuran Pribadi</p>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Kirim pengingat sebelum jatuh tempo</p>
+                  </div>
+                  <input type="checkbox" checked="" class="w-5 h-5 rounded border-dark-outline-variant bg-dark-surface-container-low text-dark-primary focus:ring-dark-primary">
+                </label>
+
+                <label class="py-gutter-sm flex items-center justify-between gap-gutter-md cursor-pointer">
+                  <div>
+                    <p class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Voting &amp; Hasil Usulan</p>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Kabar saat voting dibuka atau selesai</p>
+                  </div>
+                  <input type="checkbox" checked="" class="w-5 h-5 rounded border-dark-outline-variant bg-dark-surface-container-low text-dark-primary focus:ring-dark-primary">
+                </label>
+
+                <label class="py-gutter-sm flex items-center justify-between gap-gutter-md cursor-pointer">
+                  <div>
+                    <p class="font-label text-label-md text-dark-on-surface" data-design-text-token="label-md">Kunci PIN Keamanan</p>
+                    <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Lindungi akses pencatatan kas Admin</p>
+                  </div>
+                  <input type="checkbox" checked="" class="w-5 h-5 rounded border-dark-outline-variant bg-dark-surface-container-low text-dark-primary focus:ring-dark-primary">
+                </label>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Logout Action Isolated at Bottom -->
+        <section class="pt-gutter-xs">
+          <button type="button" onclick="window.location.href='../auth-phone/MasukNomorHP.html'" class="w-full lg:w-auto inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-md bg-dark-error-container text-dark-on-error-container font-label text-label-lg hover:opacity-90 transition-opacity">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-lg">Keluar dari Akun</span>
+          </button>
+        </section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Navigasi utama" class="lg:hidden fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-dark-surface-container-lowest border-t border-dark-outline-variant/60 px-gutter-lg py-gutter-sm">
+      <div class="grid grid-cols-3 items-center">
+        <a href="../groups-home/BerandaGrup.html" class="flex flex-col items-center gap-0.5 py-1 text-dark-on-surface-variant hover:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span>
+        </a>
+        <a href="../notifications/Notifikasi.html" class="flex flex-col items-center gap-0.5 py-1 text-dark-on-surface-variant hover:text-dark-on-surface relative">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Notifikasi</span>
+        </a>
+        <a href="PreferensiAksesibilitas.html" aria-current="page" class="flex flex-col items-center gap-0.5 py-1 text-dark-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">settings</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Pengaturan</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function setPreviewTheme(mode) {
+      var card = document.getElementById('preview-card');
+      var lbl = document.getElementById('preview-label');
+      var amt = document.getElementById('preview-amount');
+      var body = document.getElementById('preview-body');
+      var btnDark = document.getElementById('theme-dark-btn');
+      var btnLight = document.getElementById('theme-light-btn');
+
+      if (mode === 'light') {
+        card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md';
+        lbl.className = 'font-label text-label-md text-light-on-surface-variant';
+        amt.className = 'font-headline text-headline-md text-light-primary tabular-nums';
+        body.className = 'font-body text-body-sm text-light-on-surface-variant';
+        btnLight.className = 'flex items-center justify-center gap-1.5 py-gutter-sm px-gutter-md rounded-md border border-dark-primary bg-dark-secondary-container/30 text-dark-on-surface font-label text-label-md';
+        btnDark.className = 'flex items-center justify-center gap-1.5 py-gutter-sm px-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface-variant font-label text-label-md';
+      } else {
+        card.className = 'bg-dark-surface-container-lowest border border-dark-outline-variant/60 rounded-lg p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md';
+        lbl.className = 'font-label text-label-md text-dark-on-surface-variant';
+        amt.className = 'font-headline text-headline-md text-dark-primary tabular-nums';
+        body.className = 'font-body text-body-sm text-dark-on-surface-variant';
+        btnDark.className = 'flex items-center justify-center gap-1.5 py-gutter-sm px-gutter-md rounded-md border border-dark-primary bg-dark-secondary-container/30 text-dark-on-surface font-label text-label-md';
+        btnLight.className = 'flex items-center justify-center gap-1.5 py-gutter-sm px-gutter-md rounded-md border border-dark-outline-variant bg-dark-surface-container-low text-dark-on-surface-variant font-label text-label-md';
+      }
+    }
+
+    function setTextScale(label, tokenClass, btn) {
+      document.getElementById('text-size-label').textContent = label;
+      var btns = document.querySelectorAll('.size-btn');
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].className = 'size-btn py-1.5 rounded-sm font-label text-label-sm text-dark-on-surface-variant';
+      }
+      btn.className = 'size-btn py-1.5 rounded-sm bg-dark-primary text-dark-on-primary font-label text-label-sm';
+      var previewBody = document.getElementById('preview-body');
+      previewBody.className = 'font-body ' + tokenClass + ' text-dark-on-surface-variant';
+    }
+
+    function toggleHighContrast(enabled) {
+      var card = document.getElementById('preview-card');
+      if (enabled) {
+        card.classList.add('border-2', 'border-dark-on-surface');
+      } else {
+        card.classList.remove('border-2', 'border-dark-on-surface');
+      }
+    }
+  </script>
+
+
+</body></html>
