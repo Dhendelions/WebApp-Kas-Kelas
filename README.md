@@ -1,59 +1,188 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Kas Kita
 
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="public/images/logo.png" alt="Kas Kita Logo" width="110">
 </p>
 
-## About Laravel
+<h3 align="center">Ruang obrolan grup dan pencatatan kas kelas yang transparan.</h3>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+  Aplikasi berbasis web untuk membantu pengelolaan keuangan kelas menjadi lebih mudah, terstruktur, dan transparan.
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Development-blue?style=for-the-badge" alt="Development">
+  <img src="https://img.shields.io/badge/Version-1.0-green?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/Platform-Web%20App-orange?style=for-the-badge" alt="Platform">
+</p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 📖 Tentang Kas Kita
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+**Kas Kita** merupakan aplikasi pengelolaan kas kelas berbasis web yang dirancang untuk mempermudah proses pencatatan, pemantauan, dan pelaporan keuangan kelas.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Aplikasi ini mengintegrasikan pencatatan keuangan dengan komunikasi antaranggota kelas dalam satu platform. Dengan demikian, setiap aktivitas keuangan dapat dikelola secara lebih sistematis dan informasi keuangan dapat diakses secara transparan oleh anggota yang memiliki akses.
 
-## Laravel Sponsors
+Kas Kita dikembangkan dengan pendekatan **Human-Centered Design**, yaitu mengutamakan kebutuhan, kenyamanan, dan kemudahan pengguna dalam menggunakan aplikasi.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## ✨ Fitur Utama
 
-### Premium Partners
+| Fitur | Deskripsi |
+|---|---|
+| 💬 Chat Grup | Sarana komunikasi dan diskusi antaranggota kelas dalam satu ruang percakapan. |
+| 📊 Laporan Keuangan | Menampilkan ringkasan kondisi keuangan kelas, termasuk pemasukan, pengeluaran, dan saldo. |
+| 💰 Pencatatan Kas | Memudahkan pengelola dalam mencatat aktivitas pemasukan dan pengeluaran kas. |
+| 🧾 Pencatatan Transaksi | Menyediakan formulir pencatatan transaksi agar setiap aktivitas keuangan terdokumentasi. |
+| 🌐 Komunitas | Menjadi ruang interaksi dan keterhubungan antaranggota dalam lingkungan aplikasi. |
+| 📋 Log Aktivitas | Menampilkan riwayat aktivitas untuk membantu pemantauan perubahan dan pengelolaan data. |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 👥 Hak Akses Pengguna
 
-## Contributing
+Kas Kita memiliki dua jenis peran pengguna:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**1. Admin**
+- Mengelola informasi grup kelas.
+- Mengelola pencatatan keuangan.
+- Melakukan pengelolaan transaksi.
+- Mengakses fitur administrasi sesuai kewenangan.
+- Memantau aktivitas dalam grup.
 
-## Code of Conduct
+**2. Member**
+- Melihat laporan keuangan kelas.
+- Melihat informasi pencatatan kas.
+- Menggunakan fitur komunikasi grup.
+- Mengakses informasi sesuai hak akses anggota.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 🛠️ Teknologi
 
-## Security Vulnerabilities
+Kas Kita dikembangkan menggunakan teknologi web modern dengan fokus pada performa, kemudahan pemeliharaan, dan pengalaman pengguna.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- **Backend:** Laravel
+- **Frontend:** Blade
+- **Styling:** Tailwind CSS
+- **Interaktivitas:** Livewire dan Alpine.js
+- **Database:** MySQL
+- **Platform:** Progressive Web App (PWA)
 
-## License
+## 🎨 Prinsip Pengembangan
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Pengembangan Kas Kita mengacu pada beberapa prinsip utama:
+
+- **Transparency:** Mendorong keterbukaan informasi keuangan kelas.
+- **Accessibility:** Memudahkan pengguna mengakses informasi melalui perangkat yang berbeda.
+- **Usability:** Mengutamakan antarmuka yang sederhana dan mudah dipahami.
+- **Accountability:** Mendukung pencatatan aktivitas keuangan yang terstruktur.
+- **Human-Centered:** Mengutamakan kebutuhan dan pengalaman pengguna.
+
+## 🚀 Instalasi dan Menjalankan Project
+
+Pastikan perangkat telah memiliki:
+
+- PHP sesuai versi Laravel yang digunakan.
+- Composer.
+- Node.js dan NPM.
+- MySQL.
+- Git.
+
+**1. Clone repository**
+
+```bash
+git clone https://github.com/USERNAME/REPOSITORY.git
+```
+
+**2. Masuk ke direktori project**
+
+```bash
+cd nama-project
+```
+
+**3. Install dependencies**
+
+```bash
+composer install
+npm install
+```
+
+**4. Buat file environment**
+
+```bash
+cp .env.example .env
+```
+
+**5. Generate application key**
+
+```bash
+php artisan key:generate
+```
+
+**6. Konfigurasikan database**
+
+Sesuaikan konfigurasi database pada file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=kas_kita
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+**7. Jalankan migrasi database**
+
+```bash
+php artisan migrate
+```
+
+**8. Jalankan aplikasi**
+
+Terminal pertama:
+
+```bash
+npm run dev
+```
+
+Terminal kedua:
+
+```bash
+php artisan serve
+```
+
+Aplikasi dapat diakses melalui:
+
+```text
+http://127.0.0.1:8000
+```
+
+## 📱 Platform
+
+Kas Kita dirancang dengan pendekatan **Mobile First**, sehingga tampilan dan pengalaman pengguna dioptimalkan untuk perangkat mobile, sekaligus tetap mendukung penggunaan melalui desktop.
+
+## 🔒 Keamanan dan Privasi
+
+Kas Kita menerapkan pembagian hak akses berdasarkan peran pengguna untuk membantu menjaga keamanan informasi dan membatasi pengelolaan data sesuai kewenangan masing-masing.
+
+Informasi akun dan data keuangan perlu dikelola secara bertanggung jawab.
+
+## 📌 Status Pengembangan
+
+Project ini dikembangkan sebagai bagian dari perancangan dan implementasi aplikasi pencatatan kas kelas berbasis web dengan pendekatan UI/UX Human-Centered Design.
+
+**Versi:** 1.0
+
+**Status:** Development
+
+## 👨‍💻 Developer
+
+Dikembangkan oleh:
+
+**Crissencio Dheni**
+
+Project: **Kas Kita**
+
+---
+
+<p align="center">
+  <strong>Kas Kita — Kelola Bersama, Transparan Selamanya.</strong>
+</p>
